@@ -15,7 +15,7 @@ A config file consists of three main sections. An example MOE configuration foll
 Example
 ------
 
-```json
+```
 {
   "#": "This is the MOE config file"    **COMMENT**
   "name": "myproject”,    **PROJECT NAME**
